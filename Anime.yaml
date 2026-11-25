@@ -8,7 +8,6 @@ payload:
   - DOMAIN-SUFFIX,nyaa.si
   - DOMAIN-SUFFIX,hxcy.top
   - DOMAIN-SUFFIX,moeli-desu.com
-  - GEOSITE,picacg
   - DOMAIN-SUFFIX,hitomi.la
   - DOMAIN-SUFFIX,wnacg.com
   - DOMAIN-SUFFIX,nhentai.net
@@ -19,6 +18,6 @@ payload:
   - DOMAIN-SUFFIX,vcb-s.com
   - DOMAIN-SUFFIX,north-plus.net
   - DOMAIN-SUFFIX,anibt.net
-  
+  - DOMAIN-SUFFIX,huangguoai.com
 
 
